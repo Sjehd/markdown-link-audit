@@ -1,0 +1,21 @@
+{
+  "name": "markdown-link-audit",
+  "version": "1.0.0",
+  "description": "Check local Markdown links and heading anchors without dependencies.",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "markdown-link-audit": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/audit.js && node --check bin/cli.js && npm test"
+  }
+}
